@@ -5,6 +5,7 @@ Training in cold weather presents its own set of challenges, especially when it 
 Training in the cold can feel like an uphill battle if you don’t have the proper gear. The key to managing this is layering, and the right long sleeve compression shirt can be an essential base layer for winter workouts. These shirts are engineered to provide a snug, supportive fit while offering warmth and moisture-wicking properties.
 
 One of the standout features of compression shirts is their ability to regulate body temperature. The fabric is designed to trap heat close to the body, preventing cold air from infiltrating while also releasing excess heat. This thermoregulation ensures that you stay warm, without overheating during intense physical activities.
+![ELITE-LONG-SLEEVE-COMPRESSION-SHIRT](https://www.elitesport.soccer/wp-content/webp-express/webp-images/uploads/2022/04/ELITE-LONG-SLEEVE-COMPRESSION-SHIRT-02.png.webp)
 
 **Benefits of Long Sleeve Compression Shirts for Cold Weather**
 
